@@ -6,11 +6,10 @@ O script cria o banco de dados `escola`, a tabela `students` (e a altera para in
 
 ## 2. Como Executar o Projeto
 
-O projeto é configurado para ser executado via **Maven**.
+O projeto é configurado para ser executado via **INTELLIJ**.
 
 ### Pré-requisitos
 * Java Development Kit (JDK) 21.
-* Apache Maven.
 
 ### Comando de Execução
 
